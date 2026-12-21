@@ -10,10 +10,6 @@
 
 
 
-<br>
-
-
-
 
 ![Alt Text](https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/math777.jpg)
 
@@ -21,11 +17,6 @@
 
 
 
-
-
-<br>
-
-<br>
 
 <br>
 
@@ -51,29 +42,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -150,17 +118,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </table>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
 
 
 
